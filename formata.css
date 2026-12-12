@@ -1,0 +1,122 @@
+* {
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background-color: #f0f4f8;
+text-align: center;
+margin: 0;
+padding: 30px;
+color: #263746;
+}
+
+h1 {
+color: #183b56;
+font-size: 32px;
+margin-bottom: 25px;
+}
+
+hr {
+border: none;
+height: 2px;
+background-color: #ccd6e0;
+margin-bottom: 30px;
+}
+
+form {
+background-color: white;
+max-width: 450px;
+margin: 30px auto;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 4px 15px #00000015;
+}
+
+label {
+font-size: 15px;
+font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"] {
+width: 100%;
+padding: 10px;
+margin: 8px 0;
+border: 1px solid #cbd5e1;
+border-radius: 6px;
+font-size: 15px;
+outline: none;
+}
+
+input:focus {
+border-color: #2563eb;
+}
+
+input[type="radio"] {
+accent-color: #2563eb;
+cursor: pointer;
+}
+
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+button {
+background-color: #183b56;
+color: white;
+border: none;
+padding: 12px 22px;
+margin: 5px;
+border-radius: 6px;
+font-size: 15px;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+}
+
+input[type="button"]:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+button:hover {
+background-color: #2563eb;
+transform: translateY(-2px);
+}
+
+input[value="Excluir"] {
+background-color: #dc2626;
+}
+
+input[value="Excluir"]:hover {
+background-color: #991b1b;
+}
+
+table {
+width: 90%;
+max-width: 1000px;
+margin: 30px auto;
+border-collapse: collapse;
+background-color: white;
+box-shadow: 0 4px 15px #00000015;
+}
+
+th {
+background-color: #183b56;
+color: white;
+padding: 14px;
+}
+
+td {
+padding: 12px;
+border: 1px solid #dce3eb;
+}
+
+tr:nth-child(even) {
+background-color: #edf2f7;
+}
+
+tr:hover td {
+background-color: #dbeafe;
+}
