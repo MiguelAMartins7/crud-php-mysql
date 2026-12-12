@@ -15,6 +15,16 @@ Projeto acadêmico do curso Técnico em Desenvolvimento de Sistemas, desenvolvid
 
 PHP 8.x · MySQL · PDO · JavaScript · HTML · CSS · Git · XAMPP
 
+## Demonstração
+
+Captura do menu principal no ambiente local de teste e imagens das interfaces de cadastro e pesquisa renderizadas a partir do código, sem dados pessoais.
+
+![Menu principal](docs/imagens/menu-principal.png)
+
+![Cadastro](docs/imagens/cadastro.png)
+
+![Pesquisa](docs/imagens/pesquisa.png)
+
 ## Execução local
 
 1. Instale PHP 8.x com as extensões `pdo_mysql` e `mbstring`, além de um servidor MySQL. O XAMPP também pode fornecer o PHP.
