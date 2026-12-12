@@ -19,11 +19,11 @@ PHP 8.x · MySQL · PDO · JavaScript · HTML · CSS · Git · XAMPP
 
 Captura do menu principal no ambiente local de teste e imagens das interfaces de cadastro e pesquisa renderizadas a partir do código, sem dados pessoais.
 
-![Menu principal](docs/imagens/menu-principal.png)
+![Menu principal](https://github.com/user-attachments/assets/d8c7a429-e129-4747-b2d1-7d77321996d5)
 
-![Cadastro](docs/imagens/cadastro.png)
+![Cadastro](https://github.com/user-attachments/assets/5105015e-548f-4833-b4a2-84d172625b0f)
 
-![Pesquisa](docs/imagens/pesquisa.png)
+![Pesquisa](https://github.com/user-attachments/assets/d9c3eac2-1910-4b95-8c2d-be6469c5e0d8)
 
 ## Execução local
 
